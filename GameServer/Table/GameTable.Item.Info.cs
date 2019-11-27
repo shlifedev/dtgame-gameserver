@@ -12,7 +12,16 @@ static bool isLoaded = false;
 	public static Dictionary<int, Info> dict       = new Dictionary<int, Info>();
 	public int Index;
 	public string Name;
-	public float Value;
+	public int MaxCount;
+	public int GivenBuff;
+	public int Range;
+	public int MaxUse;
+	public bool Stackable;
+	public bool Dropable;
+	public bool Tradeable;
+	public string SpritePath;
+	public bool IsKillerItem;
+	public bool Findable;
  
 
 #if !SERVER
