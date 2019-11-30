@@ -11,8 +11,8 @@ static bool isLoaded = false;
 	public static List<Translate_Name>       list       = new List<Translate_Name>();
 	public static Dictionary<int, Translate_Name> dict       = new Dictionary<int, Translate_Name>();
 	public int Index;
-	public string EN;
-	public string KR;
+	public string Name;
+	public float BuffTime;
  
 
 #if !SERVER
