@@ -15,7 +15,7 @@ static bool isLoaded = false;
 	public float BuffTime;
 	public int EndNextBuff;
 	public bool Removeable;
-	public bool RecordGiver;
+	public bool IsPublic;
 	public bool Stackable;
 	public EBuffType BuffType;
 	public bool Tradeable;
